@@ -2,6 +2,8 @@
 
 [![I'm Angel Chávez!](assets/animation.gif)](https://github.com/angelchavez19)
 
+[![Vue.js Senior Certificate](https://img.shields.io/badge/Official_Vue.js_Certified-Senior-10B981?style=for-the-badge&logo=vuedotjs&logoColor=white&labelColor=065F46)](https://certificates.dev/vuejs/certificates/9f7d4586-c63b-4e67-8d00-9ecf612542a3)
+
 <p>
     <!-- <a href="https://www.youtube.com/@caminoAsenior">
         <img src="https://cdn3.iconfinder.com/data/icons/social-network-30/512/social-06-512.png" alt="YouTube" width="48px" height="48px">
@@ -61,19 +63,4 @@ A minimalist clone of Google Drive
 
 [![FastAPI, Vue, SASS](https://skillicons.dev/icons?i=fastapi,vue,sass)](https://skillicons.dev)
 
-
-## 🏆 My Stats:
-
-<p align="center">
-    <img height=175 alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=angelchavez19&show_icons=true&count_private=true&theme=dark" />&nbsp;&nbsp;
-    <img height=175 alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=angelchavez19&layout=compact&theme=dark" />&nbsp;&nbsp;
-  <img src ="https://github-readme-streak-stats.herokuapp.com?user=angelchavez19&layout=compact&theme=dark">
-</p>
-
-<p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=angelchavez19&theme=tokyonight"/>
-</p>
-
-
-</div>
 
