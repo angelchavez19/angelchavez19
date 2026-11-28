@@ -24,12 +24,3 @@
 ## 💡 A Quote:
 
 [![A random quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)](https://github.com/piyushsuthar/github-readme-quotes)
-
-
-### [Minimalist Clone of Google Drive](https://github.com/angelchavez19/google-drive-clone-v1)
-
-A minimalist clone of Google Drive
-
-[![FastAPI, Vue, SASS](https://skillicons.dev/icons?i=fastapi,vue,sass)](https://skillicons.dev)
-
-
