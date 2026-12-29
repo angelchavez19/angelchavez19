@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/Official_Vue.js_Certified-Senior_L2-10B981?style=for-the-badge&logo=vuedotjs&logoColor=white&labelColor=0F1014" alt="Vue.js Senior Developer Level II" />
   </a>
   <a href="https://angelchavez.dev">
-    <img src="https://img.shields.io/badge/Portfolio-angelchavez.dev-DCA006?style=for-the-badge&logo=safari&logoColor=0F1014&labelColor=17191F" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-angelchavez.dev-DCA006?style=for-the-badge&labelColor=17191F&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cGF0aCBkPSJtMCA1MCAyMC0yNXYxMi41TDEwIDUwbDEwIDEyLjVWNzV6bTQ4IDUwaC04bC0yLTIuNVYxNWwtNCA1djMwbDQgNHY2bC00LTR2MzYuNUwyNCA4MFYyMEw0MCAwaDh6bTQgMGg4bDE2LTIwVjYwSDY2djIwbC00IDVWMTVsNCA1djIwaDEwVjIwTDYwIDBoLTh6bTQ4LTUwTDgwIDI1djEyLjVMOTAgNTAgODAgNjIuNVY3NXoiIGZpbGw9IiNEQ0EwMDYiLz48L3N2Zz4%3D" alt="Portfolio" />
   </a>
   <a href="https://caminoasenior.angelchavez.dev">
     <img src="https://img.shields.io/badge/Blog-Camino_a_Senior-A0673E?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=17191F" alt="Blog Camino a Senior" />
