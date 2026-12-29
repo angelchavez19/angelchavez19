@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="36" viewBox="0 0 900 36" role="img" aria-label="Neovim statusline footer">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="1" y="1" width="898" height="34" rx="8"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#barClip)">
+    <rect x="1" y="1" width="898" height="34" fill="#13151A"/>
+
+    <!-- Git branch segment -->
+    <polygon points="84,1 174,1 186,18 174,35 84,35" fill="#1E212A"/>
+    <text x="139" y="22" text-anchor="middle" class="mono" font-size="11.5" fill="#C4C2C3">main</text>
+
+    <!-- NORMAL mode segment interlocking cleanly -->
+    <polygon points="1,1 84,1 96,18 84,35 1,35" fill="#DCA006"/>
+    <text x="44" y="22" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#0F1014">NORMAL</text>
+
+    <!-- Center info -->
+    <text x="208" y="22" class="mono" font-size="11.5" fill="#898788">README.md  ·  angelchavez.dev  ·  caminoasenior.angelchavez.dev</text>
+
+    <!-- UTF-8 segment -->
+    <polygon points="738,1 820,1 820,35 738,35 726,18" fill="#1E212A"/>
+    <text x="774" y="22" text-anchor="middle" class="mono" font-size="11" fill="#898788">UTF-8</text>
+
+    <!-- 2027 segment interlocking cleanly -->
+    <polygon points="820,1 899,1 899,35 820,35 808,18" fill="#A0673E"/>
+    <text x="856" y="22" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#0F1014">2027</text>
+  </g>
+
+  <rect x="1" y="1" width="898" height="34" rx="8" fill="none" stroke="#272A33" stroke-width="1"/>
+</svg>

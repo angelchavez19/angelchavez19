@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" role="img" aria-label="Angel Chávez — Full Stack Software Engineer">
+  <defs>
+    <linearGradient id="hyprBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DCA006" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#A0673E" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#DCA006" stop-opacity="0.5"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="18%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#DCA006" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#A0673E" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0F1014" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#2A2D36" opacity="0.55"/>
+    </pattern>
+    <clipPath id="winClip">
+      <rect x="2" y="2" width="896" height="232" rx="14"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .cursor { animation: blink 1.15s steps(1, end) infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#winClip)">
+    <!-- Base window background -->
+    <rect x="2" y="2" width="896" height="232" fill="#0F1014"/>
+    <rect x="2" y="2" width="896" height="232" fill="url(#dotGrid)"/>
+    <rect x="2" y="2" width="896" height="232" fill="url(#goldGlow)"/>
+
+    <!-- Kitty slanted powerline tab bar -->
+    <rect x="2" y="2" width="896" height="36" fill="#14161C"/>
+    <line x1="2" y1="38" x2="898" y2="38" stroke="#252832" stroke-width="1"/>
+
+    <!-- Active Tab 1 -->
+    <polygon points="14,38 22,10 198,10 206,38" fill="#DCA006"/>
+    <text x="34" y="28" class="mono" font-size="11.5" font-weight="700" fill="#0F1014">1: ~/angelchavez19</text>
+
+    <!-- Inactive Tab 2 -->
+    <polygon points="208,38 216,10 318,10 326,38" fill="#1D2028"/>
+    <text x="232" y="28" class="mono" font-size="11.5" font-weight="500" fill="#898788">2: nvim</text>
+
+    <!-- Inactive Tab 3 -->
+    <polygon points="328,38 336,10 448,10 456,38" fill="#181A21"/>
+    <text x="352" y="28" class="mono" font-size="11.5" font-weight="500" fill="#6A6A6F">3: aws-cdk</text>
+
+    <!-- Right status pill -->
+    <circle cx="728" cy="20" r="3.5" fill="#10B981"/>
+    <text x="740" y="24" class="mono" font-size="11" fill="#898788">arch · hyprland · 2027</text>
+
+    <!-- Prompt line (single-line tspans avoid SVG whitespace collapse quirks) -->
+    <text x="34" y="76" class="mono" font-size="13"><tspan fill="#DCA006" font-weight="700">angel@arch</tspan><tspan fill="#595C63">:</tspan><tspan fill="#A0673E" font-weight="600">~</tspan><tspan fill="#6A6A6F">$ </tspan><tspan fill="#E4E3E4">whoami --verbose</tspan></text>
+    <!-- Beam cursor (matches kitty.conf cursor_shape beam) -->
+    <rect x="271" y="63" width="2.2" height="16" rx="1" fill="#DCA006" class="cursor"/>
+
+    <!-- Main Name -->
+    <text x="34" y="130" class="mono" font-size="38" font-weight="700" fill="#F4F3F4" letter-spacing="-0.8">Angel Chávez</text>
+
+    <!-- Role + Accent underline bar -->
+    <rect x="34" y="144" width="44" height="3" rx="1.5" fill="#DCA006"/>
+    <rect x="82" y="144" width="18" height="3" rx="1.5" fill="#A0673E"/>
+
+    <text x="34" y="172" class="mono" font-size="15.5" font-weight="600"><tspan fill="#DCA006">Full Stack Software Engineer</tspan><tspan fill="#595C63"> · </tspan><tspan fill="#C4C2C3" font-weight="400">Peru</tspan><tspan fill="#595C63"> · </tspan><tspan fill="#10B981" font-weight="500">Vue.js Senior Certified</tspan></text>
+
+    <!-- Subtitle -->
+    <text x="34" y="202" class="mono" font-size="13" fill="#898788">
+      Building SaaS platforms, B2B systems &amp; clean cloud architectures from end to end.
+    </text>
+
+    <!-- Subtle right decorative tag -->
+    <g transform="translate(744, 72)">
+      <rect x="0" y="0" width="122" height="122" rx="14" fill="#15171D" stroke="#252832" stroke-width="1"/>
+      <!-- Minimal geometric Arch-inspired chevron monogram -->
+      <path d="M61 24 L94 94 L77 94 L68 74 L54 74 L45 94 L28 94 Z" fill="none" stroke="#DCA006" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M61 44 L71 66 L51 66 Z" fill="#A0673E" opacity="0.85"/>
+      <text x="61" y="112" text-anchor="middle" class="mono" font-size="9.5" fill="#6A6A6F" letter-spacing="1.6">ARCH · NVIM</text>
+    </g>
+  </g>
+
+  <!-- Hyprland 45deg active border -->
+  <rect x="2" y="2" width="896" height="232" rx="14" fill="none" stroke="url(#hyprBorder)" stroke-width="2"/>
+</svg>

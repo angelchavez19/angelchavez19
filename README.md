@@ -1,26 +1,86 @@
 <div align="center">
 
-[![I'm Angel Chávez!](assets/animation.gif)](https://github.com/angelchavez19)
+<a href="https://angelchavez.dev">
+  <img src="assets/hero.svg" alt="Angel Chávez — Full Stack Software Engineer" width="100%" />
+</a>
 
-[![Vue.js Senior Certificate](https://img.shields.io/badge/Official_Vue.js_Certified-Senior-10B981?style=for-the-badge&logo=vuedotjs&logoColor=white&labelColor=065F46)](https://certificates.dev/vuejs/certificates/9f7d4586-c63b-4e67-8d00-9ecf612542a3)
+<br />
 
 <p>
-    <!-- <a href="https://www.youtube.com/@caminoAsenior">
-        <img src="https://cdn3.iconfinder.com/data/icons/social-network-30/512/social-06-512.png" alt="YouTube" width="48px" height="48px">
-    </a> &nbsp; -->
-    <a href="https://www.linkedin.com/in/angel-chávez">
-        <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn">
-    </a> &nbsp;
-    <a href="https://angelchavez.dev">
-        <img src="assets/favicon.png" alt="My Website">
-    </a> &nbsp;
+  <a href="https://certificates.dev/vuejs/certificates/9f7d4586-c63b-4e67-8d00-9ecf612542a3">
+    <img src="https://img.shields.io/badge/Official_Vue.js_Certified-Senior_L2-10B981?style=for-the-badge&logo=vuedotjs&logoColor=white&labelColor=0F1014" alt="Vue.js Senior Developer Level II" />
+  </a>
+  <a href="https://angelchavez.dev">
+    <img src="https://img.shields.io/badge/Portfolio-angelchavez.dev-DCA006?style=for-the-badge&logo=safari&logoColor=0F1014&labelColor=17191F" alt="Portfolio" />
+  </a>
+  <a href="https://caminoasenior.angelchavez.dev">
+    <img src="https://img.shields.io/badge/Blog-Camino_a_Senior-A0673E?style=for-the-badge&logo=bookstack&logoColor=white&labelColor=17191F" alt="Blog Camino a Senior" />
+  </a>
+  <a href="https://www.linkedin.com/in/angel-ch%C3%A1vez/">
+    <img src="https://img.shields.io/badge/LinkedIn-angel--chávez-2A2D36?style=for-the-badge&logo=linkedin&logoColor=DCA006&labelColor=17191F" alt="LinkedIn" />
+  </a>
+  <a href="https://www.youtube.com/@caminoAsenior">
+    <img src="https://img.shields.io/badge/YouTube-@caminoAsenior-2A2D36?style=for-the-badge&logo=youtube&logoColor=EF4444&labelColor=17191F" alt="YouTube" />
+  </a>
 </p>
+
+<br />
+
+<img src="assets/neofetch.svg" alt="System and engineering profile specs" width="100%" />
 
 </div>
 
+<br />
+
+### Featured Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/angelchavez19/cloud-drive">
+        <img src="https://res.cloudinary.com/dyb6gvqzx/image/upload/v1798487244/cloud-drive-preview_h676ta.png" alt="CloudDrive preview" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://github.com/angelchavez19/cloud-drive">CloudDrive</a></strong> &nbsp;<code>Go</code> <code>Next.js</code> <code>AWS CDK</code>
+      <br />
+      Minimalist Google Drive on AWS with Cognito OAuth2/PKCE, S3 direct &amp; multipart uploads, DynamoDB Single-Table, SQS + DLQ async thumbnails, and a pure-Go SigV4 backend.
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <strong><a href="https://caminoasenior.angelchavez.dev">Camino a Senior</a></strong> &nbsp;<code>Vue</code> <code>Blog</code>
+        <br />
+        Developer blog with engineering guides, architecture notes, and practical tips.
+        <br />
+        <a href="https://github.com/angelchavez19/camino-a-senior">Repository</a> · <a href="https://caminoasenior.angelchavez.dev">Read the blog</a>
+      </p>
+      <hr />
+      <p>
+        <strong><a href="https://github.com/angelchavez19/nest-auth-template">Nest &amp; Nuxt Auth Templates</a></strong> &nbsp;<code>NestJS</code> <code>Nuxt</code> <code>Prisma</code>
+        <br />
+        Full-stack authentication templates with refresh tokens, dynamic RBAC, OAuth2, MFA, and audit logs.
+        <br />
+        <a href="https://github.com/angelchavez19/nest-auth-template">NestJS Backend</a> · <a href="https://github.com/angelchavez19/nuxt-auth-template">Nuxt Frontend</a>
+      </p>
+      <hr />
+      <p>
+        <strong><a href="https://github.com/angelchavez19/simple-crm">Simple CRM</a></strong> &nbsp;<code>Angular 20</code> <code>RxJS</code> <code>Tailwind v4</code>
+        <br />
+        Hands-on CRM dashboard built incrementally with reactive streams, typed forms, and modern Angular patterns.
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+### Tech Matrix
 
 <div align="center">
+  <img src="assets/stack.svg" alt="Tech Stack Matrix" width="100%" />
+</div>
 
-## 💡 A Quote:
+<br />
 
-[![A random quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)](https://github.com/piyushsuthar/github-readme-quotes)
+<div align="center">
+  <img src="assets/footer.svg" alt="Neovim statusline footer" width="100%" />
+</div>
