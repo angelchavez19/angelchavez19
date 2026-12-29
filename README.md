@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://angelchavez.dev">
-  <img src="assets/hero.svg" alt="Angel Chávez — Full Stack Software Engineer" width="100%" />
+  <img src="assets/hero.svg?v=2" alt="Angel Chávez — Full Stack Software Engineer" width="100%" />
 </a>
 
 <br />
@@ -29,7 +29,7 @@
 
 <br />
 
-<img src="assets/neofetch.svg" alt="System and engineering profile specs" width="100%" />
+<img src="assets/neofetch.svg?v=2" alt="System and engineering profile specs" width="100%" />
 
 </div>
 
