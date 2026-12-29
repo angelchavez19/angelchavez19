@@ -22,6 +22,9 @@
   <a href="https://www.youtube.com/@caminoAsenior">
     <img src="https://img.shields.io/badge/YouTube-@caminoAsenior-2A2D36?style=for-the-badge&logo=youtube&logoColor=EF4444&labelColor=17191F" alt="YouTube" />
   </a>
+  <a href="https://www.chess.com/member/achavezg">
+    <img src="https://img.shields.io/badge/Chess.com-achavezg-2A2D36?style=for-the-badge&logo=chessdotcom&logoColor=81B64C&labelColor=17191F" alt="Chess.com" />
+  </a>
 </p>
 
 <br />
